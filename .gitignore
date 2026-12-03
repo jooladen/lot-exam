@@ -1,0 +1,5 @@
+# 의존성 (pnpm install로 복원)
+node_modules
+
+# 외부 사이트 인증 토큰이 포함된 로그 — 공개 저장소에 올리면 안 됨
+.playwright-mcp/console-2026-11-01T23-55-42-902Z.log

@@ -1,0 +1,65 @@
+{
+  "id": "cp-1793325754813",
+  "createdAt": "2026-10-30T02:02:34.813Z",
+  "type": "phase_transition",
+  "phase": "plan",
+  "feature": "egg-lot-simulator",
+  "description": "plan → design",
+  "pdcaStatusHash": "0e6543636a000e763f288a27e2a595aafcbc8ab76f863ed78b578c07a5a831ef",
+  "pdcaStatus": {
+    "version": "3.0",
+    "lastUpdated": "2026-10-30T02:02:08.573Z",
+    "activeFeatures": [
+      "egg-lot-simulator"
+    ],
+    "primaryFeature": "egg-lot-simulator",
+    "features": {
+      "egg-lot-simulator": {
+        "phase": "plan",
+        "startedAt": "2026-10-30T02:02:08.573Z",
+        "updatedAt": "2026-10-30T02:02:08.573Z",
+        "documents": {
+          "plan": "docs/01-plan/features/egg-lot-simulator.plan.md",
+          "roadmap": "docs/ROADMAP.md"
+        },
+        "matchRate": null,
+        "iterationCount": 0
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-10-30T01:55:20.783Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-10-30T01:58:27.359Z"
+    },
+    "history": [
+      {
+        "feature": "egg-lot-simulator",
+        "action": "plan_created",
+        "at": "2026-10-30T02:02:08.573Z"
+      }
+    ],
+    "stateMachine": {
+      "defaultWorkflow": "default",
+      "activeWorkflows": {},
+      "totalTransitions": 0
+    },
+    "automation": {
+      "globalLevel": 2,
+      "trustScore": 38,
+      "pendingApprovals": 0,
+      "lastGateResult": null
+    },
+    "team": {
+      "enabled": true,
+      "stateFile": ".bkit/runtime/agent-state.json",
+      "eventsFile": ".bkit/runtime/agent-events.jsonl"
+    }
+  },
+  "fileHashes": null,
+  "path": "C:\\Users\\jooladen\\Desktop\\cursor_jakup\\lot-exam\\.bkit\\checkpoints\\cp-1793325754813.json"
+}

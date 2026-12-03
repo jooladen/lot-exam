@@ -1,0 +1,156 @@
+[     866ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=095bdd59:15801
+[   58066ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1089
+[ 1910361ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:15801
+[ 6939573ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:15801
+[ 7182603ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/domain/applyEvent.ts?t=1793335088706:0
+[ 7182604ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:1022
+[ 7192060ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/domain/applyEvent.ts?t=1793335098257:0
+[ 7192060ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:1022
+[ 7201109ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/src/domain/applyEvent.ts?t=1793335107303:0
+[ 7201110ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:1022
+[ 7467000ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/src/components/PolicyToggle.tsx?t=1793335373210:0
+[ 7467000ms] [ERROR] [vite] Failed to reload /src/components/PolicyToggle.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:1022
+[ 7485767ms] TypeError: Cannot read properties of undefined (reading 'includes')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:29:33
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:23:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[ 7485768ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7490188ms] TypeError: Cannot read properties of undefined (reading 'includes')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:29:33
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:23:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[ 7490189ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7494108ms] TypeError: Cannot read properties of undefined (reading 'includes')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:29:33
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:23:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[ 7494108ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7498303ms] TypeError: Cannot read properties of undefined (reading 'includes')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:29:33
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335391853:23:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[ 7498303ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7501868ms] TypeError: Cannot read properties of undefined (reading 'find')
+    at markedSlotsOf (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:7:29)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:49:19
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:46:25
+    at Array.map (<anonymous>)
+    at FloorView (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:28:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+[ 7501869ms] [WARNING] %s
+
+%s
+ An error occurred in the <FloorView> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7510812ms] TypeError: Cannot read properties of undefined (reading 'find')
+    at markedSlotsOf (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:7:29)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:49:19
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:46:25
+    at Array.map (<anonymous>)
+    at FloorView (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:28:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+[ 7510812ms] [WARNING] %s
+
+%s
+ An error occurred in the <FloorView> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7514582ms] TypeError: Cannot read properties of undefined (reading 'find')
+    at markedSlotsOf (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:7:29)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:49:19
+    at Array.map (<anonymous>)
+    at http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:46:25
+    at Array.map (<anonymous>)
+    at FloorView (http://localhost:5173/src/components/FloorView.tsx?t=1793335407983:28:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+[ 7514582ms] [WARNING] %s
+
+%s
+ An error occurred in the <FloorView> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7571495ms] ReferenceError: LearningPanels is not defined
+    at App (http://localhost:5173/src/App.tsx?t=1793335477588:185:28)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9025:6)
+    at performWorkOnRoot (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:8712:27)
+[ 7571495ms] [WARNING] %s
+
+%s
+ An error occurred in the <App> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[ 7575098ms] ReferenceError: LearningPanels is not defined
+    at App (http://localhost:5173/src/App.tsx?t=1793335481177:186:28)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9025:6)
+    at performWorkOnRoot (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:8712:27)
+[ 7575099ms] [WARNING] %s
+
+%s
+ An error occurred in the <App> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447

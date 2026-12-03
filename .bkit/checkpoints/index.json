@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cp-1793325754813",
+    "createdAt": "2026-10-30T02:02:34.813Z",
+    "type": "phase_transition",
+    "phase": "plan",
+    "feature": "egg-lot-simulator",
+    "description": "plan → design"
+  },
+  {
+    "id": "cp-1793326098136",
+    "createdAt": "2026-10-30T02:08:18.136Z",
+    "type": "phase_transition",
+    "phase": "design",
+    "feature": "egg-lot-simulator",
+    "description": "design → do"
+  },
+  {
+    "id": "cp-1793326673635",
+    "createdAt": "2026-10-30T02:17:53.635Z",
+    "type": "phase_transition",
+    "phase": "do",
+    "feature": "egg-lot-simulator",
+    "description": "do → check"
+  },
+  {
+    "id": "cp-1793327568850",
+    "createdAt": "2026-10-30T02:32:48.850Z",
+    "type": "phase_transition",
+    "phase": "do",
+    "feature": "egg-lot-simulator",
+    "description": "do → check"
+  },
+  {
+    "id": "cp-1793334871967",
+    "createdAt": "2026-10-30T04:34:31.967Z",
+    "type": "phase_transition",
+    "phase": "plan",
+    "feature": "egg-lot-simulator-v2",
+    "description": "plan → design"
+  }
+]

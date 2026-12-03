@@ -1,0 +1,121 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "🥚 계란 랏 시뮬레이터" [level=1] [ref=e5]
+    - tablist "시나리오" [ref=e6]:
+      - 'tab "기본: 쪼개기와 추적" [selected] [ref=e7]'
+      - tab "A. 합치기 (Merge)" [ref=e8]
+      - tab "B. 소비·변환" [ref=e9]
+      - tab "C. 잔량 ID 정책" [ref=e10]
+    - button "다크 모드로 전환" [ref=e11]: 🌙 다크
+  - generic [ref=e12]:
+    - paragraph [ref=e13]: 30구 한 판을 15개씩 쪼갠 뒤, 상한 계란 하나로 농장까지 거슬러 올라가고 형제 랏까지 찾아냅니다.
+    - generic [ref=e15]:
+      - paragraph [ref=e16]:
+        - generic [ref=e17]: 스텝 2 / 7
+        - text: 쪼개기 (Split)
+      - generic [ref=e18]:
+        - button "◀ 이전" [ref=e19]
+        - button "다음 ▶" [active] [ref=e20]
+        - button "⟲ 처음부터" [ref=e21]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - heading "🏭 현장 뷰" [level=2] [ref=e24]
+      - generic [ref=e26]:
+        - heading "🏭 창고" [level=3] [ref=e27]
+        - generic [ref=e28]:
+          - article [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: LOT-001-A
+              - generic [ref=e110]: 계란 15개
+            - generic [ref=e111]:
+              - generic [ref=e112]: 🥚
+              - generic [ref=e113]: 🥚
+              - generic [ref=e114]: 🥚
+              - generic [ref=e115]: 🥚
+              - generic [ref=e116]: 🥚
+              - generic [ref=e117]: 🥚
+              - generic [ref=e118]: 🥚
+              - generic [ref=e119]: 🥚
+              - generic [ref=e120]: 🥚
+              - generic [ref=e121]: 🥚
+              - generic [ref=e122]: 🥚
+              - generic [ref=e123]: 🥚
+              - generic [ref=e124]: 🥚
+              - generic [ref=e125]: 🥚
+              - generic [ref=e126]: 🥚
+          - article [ref=e127]:
+            - generic [ref=e128]:
+              - generic [ref=e129]: LOT-001-B
+              - generic [ref=e130]: 계란 15개
+            - generic [ref=e131]:
+              - generic [ref=e132]: 🥚
+              - generic [ref=e133]: 🥚
+              - generic [ref=e134]: 🥚
+              - generic [ref=e135]: 🥚
+              - generic [ref=e136]: 🥚
+              - generic [ref=e137]: 🥚
+              - generic [ref=e138]: 🥚
+              - generic [ref=e139]: 🥚
+              - generic [ref=e140]: 🥚
+              - generic [ref=e141]: 🥚
+              - generic [ref=e142]: 🥚
+              - generic [ref=e143]: 🥚
+              - generic [ref=e144]: 🥚
+              - generic [ref=e145]: 🥚
+              - generic [ref=e146]: 🥚
+    - generic [ref=e64]:
+      - heading "🌳 족보 뷰 (Lot Genealogy)" [level=2] [ref=e65]
+      - img "랏 계보 그래프" [ref=e66]:
+        - generic [ref=e68]: 입고
+        - generic [ref=e149]: 분할
+        - generic [ref=e152]: 분할
+        - generic [ref=e69]:
+          - generic [ref=e71]: 🐔 햇살농장
+          - generic [ref=e72]: 농장코드 A1234
+        - generic [ref=e73]:
+          - generic [ref=e75]: LOT-001
+          - generic [ref=e76]: 계란 (소진)
+        - generic [ref=e153]:
+          - generic [ref=e155]: LOT-001-A
+          - generic [ref=e156]: 계란 15개
+        - generic [ref=e157]:
+          - generic [ref=e159]: LOT-001-B
+          - generic [ref=e160]: 계란 15개
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e79]: ──
+          - text: 분할·입고·출하
+        - listitem [ref=e80]:
+          - generic [ref=e81]: ──
+          - text: 합치기
+        - listitem [ref=e82]:
+          - generic [ref=e83]: "- -"
+          - text: 소비
+        - listitem [ref=e84]:
+          - generic [ref=e85]: ···
+          - text: 잔량
+        - listitem [ref=e86]:
+          - generic [ref=e87]: ■
+          - text: 시작점(불량)
+        - listitem [ref=e88]:
+          - generic [ref=e89]: ■
+          - text: 추적 경로
+        - listitem [ref=e90]:
+          - generic [ref=e91]: ■
+          - text: 소진(흐리게)
+    - generic [ref=e92]:
+      - heading "📖 해설" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - paragraph [ref=e95]: 30개 판을 15개씩 두 판으로 나눴습니다. 자식 랏 LOT-001-A와 LOT-001-B에는 "부모는 LOT-001"이라는 족보가 남습니다.
+        - generic [ref=e96]:
+          - generic [ref=e162]: 📐 ISA-95 · ISA-95 Sublot·계보
+          - generic [ref=e164]: 🏢 회사 정책 · 분할 규칙
+    - generic [ref=e101]:
+      - heading "📜 이벤트 로그" [level=2] [ref=e102]
+      - list [ref=e104]:
+        - listitem [ref=e105]:
+          - generic [ref=e106]: "1."
+          - text: "입고: 햇살농장(A1234) → LOT-001 계란 30개"
+        - listitem [ref=e165]:
+          - generic [ref=e166]: "2."
+          - text: "분할: LOT-001 → LOT-001-A(15), LOT-001-B(15)"

@@ -1,0 +1,174 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "🥚 계란 랏 시뮬레이터" [level=1] [ref=e5]
+    - tablist "시나리오" [ref=e6]:
+      - 'tab "기본: 쪼개기와 추적" [ref=e7]'
+      - tab "A. 합치기 (Merge)" [ref=e8]
+      - tab "B. 소비·변환" [ref=e9]
+      - tab "C. 잔량 ID 정책" [selected] [ref=e10]
+    - button "라이트 모드로 전환" [active] [ref=e574]: ☀️ 라이트
+  - generic [ref=e12]:
+    - paragraph [ref=e13]: 판의 일부만 쓰고 남은 계란에 같은 이름표를 쓸까, 새 이름표를 붙일까? 위의 정책 토글로 비교해 보세요.
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]:
+          - generic [ref=e17]: 스텝 5 / 5
+          - text: "리콜 범위: 정책과 무관"
+        - generic [ref=e18]:
+          - button "◀ 이전" [ref=e19]
+          - button "다음 ▶" [disabled] [ref=e20]
+          - button "⟲ 처음부터" [ref=e21]
+        - generic [ref=e480]: ✓ 마지막 스텝입니다. 다른 시나리오 탭도 해보세요
+      - radiogroup "잔량 ID 정책" [ref=e481]:
+        - generic [ref=e482]: 🏢 잔량 정책
+        - radio "잔량은 같은 ID 유지" [ref=e483]
+        - radio "잔량에 새 ID 부여" [checked] [ref=e484]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - heading "🏭 현장 뷰" [level=2] [ref=e24]
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - heading "🏭 창고" [level=3] [ref=e27]
+          - generic [ref=e485]:
+            - article [ref=e486]:
+              - generic [ref=e487]:
+                - generic [ref=e488]: PRD-001
+                - generic [ref=e489]: 계란말이 2줄
+                - generic [ref=e490]: ⏸ HOLD
+                - generic [ref=e491]: 🔴 시작점
+              - generic [ref=e492]:
+                - generic "상한 계란" [ref=e493]: 💀
+                - generic [ref=e575]: 말이
+            - article [ref=e495]:
+              - generic [ref=e496]:
+                - generic [ref=e497]: LOT-001-A-R1
+                - generic [ref=e498]: 계란 8개
+                - generic [ref=e499]: ⏸ HOLD
+                - generic [ref=e500]: ⬇ 정추적
+              - generic [ref=e501]:
+                - generic [ref=e502]: 🥚
+                - generic [ref=e503]: 🥚
+                - generic [ref=e504]: 🥚
+                - generic [ref=e505]: 🥚
+                - generic [ref=e506]: 🥚
+                - generic [ref=e507]: 🥚
+                - generic [ref=e508]: 🥚
+                - generic [ref=e509]: 🥚
+        - generic [ref=e338]:
+          - heading "🚚 행복마트" [level=3] [ref=e339]
+          - article [ref=e510]:
+            - generic [ref=e511]:
+              - generic [ref=e512]: LOT-001-B
+              - generic [ref=e513]: 계란 15개
+              - generic [ref=e514]: ⏸ HOLD
+              - generic [ref=e515]: ⬇ 정추적
+            - generic [ref=e516]:
+              - generic [ref=e517]: 🥚
+              - generic [ref=e518]: 🥚
+              - generic [ref=e519]: 🥚
+              - generic [ref=e520]: 🥚
+              - generic [ref=e521]: 🥚
+              - generic [ref=e522]: 🥚
+              - generic [ref=e523]: 🥚
+              - generic [ref=e524]: 🥚
+              - generic [ref=e525]: 🥚
+              - generic [ref=e526]: 🥚
+              - generic [ref=e527]: 🥚
+              - generic [ref=e528]: 🥚
+              - generic [ref=e529]: 🥚
+              - generic [ref=e530]: 🥚
+              - generic [ref=e531]: 🥚
+    - generic [ref=e64]:
+      - heading "🌳 족보 뷰 (Lot Genealogy)" [level=2] [ref=e65]
+      - img "랏 계보 그래프" [ref=e66]:
+        - generic [ref=e68]: 입고
+        - generic [ref=e392]: 분할
+        - generic [ref=e395]: 분할
+        - generic [ref=e533]: 출하
+        - generic [ref=e536]: 소비
+        - generic [ref=e539]: 잔량
+        - generic [ref=e69]:
+          - generic [ref=e71]: 🐔 햇살농장
+          - generic [ref=e72]: 농장코드 A1234
+        - generic [ref=e73]:
+          - generic [ref=e75]: LOT-001
+          - generic [ref=e76]: 계란 (소진)
+        - generic [ref=e420]:
+          - generic [ref=e422]: LOT-001-A
+          - generic [ref=e423]: 계란 (소진)
+        - generic [ref=e424]:
+          - generic [ref=e426]: LOT-001-B
+          - generic [ref=e427]: 계란 15개
+        - generic [ref=e540]:
+          - generic [ref=e542]: PRD-001
+          - generic [ref=e543]: 계란말이 2줄
+        - generic [ref=e544]:
+          - generic [ref=e546]: LOT-001-A-R1
+          - generic [ref=e547]: 계란 8개
+        - generic [ref=e440]:
+          - generic [ref=e442]: 🚚 행복마트
+          - generic [ref=e443]: 출하처
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e79]: ──
+          - text: 분할·입고·출하
+        - listitem [ref=e80]:
+          - generic [ref=e81]: ──
+          - text: 합치기
+        - listitem [ref=e82]:
+          - generic [ref=e83]: "- -"
+          - text: 소비
+        - listitem [ref=e84]:
+          - generic [ref=e85]: ···
+          - text: 잔량
+        - listitem [ref=e86]:
+          - generic [ref=e87]: ■
+          - text: 시작점(불량)
+        - listitem [ref=e88]:
+          - generic [ref=e89]: ■
+          - text: 추적 경로
+        - listitem [ref=e90]:
+          - generic [ref=e91]: ■
+          - text: 소진(흐리게)
+    - generic [ref=e92]:
+      - heading "📖 해설" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - paragraph [ref=e95]: 어느 정책이든 리콜 범위는 계란 23개(남은 8개 + 형제 15개)와 계란말이 2줄로 같습니다. 달라지는 것은 범위가 아니라 기록에 남는 이름표입니다.
+        - generic [ref=e96]:
+          - generic [ref=e549]: 📘 ISO 공통 · 한 단계 앞 (One step forward)
+          - generic [ref=e551]: 🏢 회사 정책 · 잔량 ID 정책
+    - generic [ref=e101]:
+      - heading "📜 이벤트 로그" [level=2] [ref=e102]
+      - generic [ref=e103]:
+        - region "리콜 범위" [ref=e552]:
+          - heading "🚨 리콜 범위" [level=3] [ref=e553]
+          - paragraph [ref=e554]: 계란 23개 + 계란말이 2줄 · 출하처 1곳
+          - generic [ref=e555]:
+            - term [ref=e556]: 원인 후보 농장
+            - definition [ref=e557]: 햇살농장
+            - term [ref=e558]: 영향 랏
+            - definition [ref=e559]: LOT-001-B(15개), PRD-001(2줄), LOT-001-A-R1(8개)
+            - term [ref=e560]: 출하처
+            - definition [ref=e561]: 행복마트
+        - list [ref=e104]:
+          - listitem [ref=e105]:
+            - generic [ref=e106]: "1."
+            - text: "입고: 햇살농장(A1234) → LOT-001 계란 30개"
+          - listitem [ref=e562]:
+            - generic [ref=e563]: "2."
+            - text: "분할: LOT-001 → LOT-001-A(15), LOT-001-B(15)"
+          - listitem [ref=e564]:
+            - generic [ref=e565]: "3."
+            - text: "출하: LOT-001-B → 행복마트"
+          - listitem [ref=e566]:
+            - generic [ref=e567]: "4."
+            - text: "소비: LOT-001-A(7) → PRD-001 계란말이 2줄 (잔량에 새 ID 부여)"
+          - listitem [ref=e568]:
+            - generic [ref=e569]: "5."
+            - text: "불량 발견: PRD-001의 1번 칸"
+          - listitem [ref=e570]:
+            - generic [ref=e571]: "6."
+            - text: "Hold: PRD-001 (사용·출하 금지)"
+          - listitem [ref=e572]:
+            - generic [ref=e573]: "7."
+            - text: "Hold: LOT-001-A-R1, LOT-001-B (사용·출하 금지)"

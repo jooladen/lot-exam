@@ -1,0 +1,17 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "🥚 계란 랏 시뮬레이터" [level=1] [ref=e5]
+    - button "다크 모드로 전환" [active] [ref=e6]: 🌙 다크
+  - main [ref=e7]:
+    - generic [ref=e8]:
+      - heading "🏭 현장 뷰" [level=2] [ref=e9]
+      - paragraph [ref=e10]: 계란판과 랏 카드 (module-4에서 구현)
+    - generic [ref=e11]:
+      - heading "🌳 족보 뷰" [level=2] [ref=e12]
+      - paragraph [ref=e13]: 농장 → 랏 → 출하처 계보 그래프 (module-4에서 구현)
+    - generic [ref=e14]:
+      - heading "📖 해설" [level=2] [ref=e15]
+      - paragraph [ref=e16]: 📘 ISO 공통 / 🏢 회사 정책 배지 (module-4에서 구현)
+    - generic [ref=e17]:
+      - heading "📜 이벤트 로그" [level=2] [ref=e18]
+      - paragraph [ref=e19]: 입고·분할·출하 기록과 리콜 범위 (module-4에서 구현)

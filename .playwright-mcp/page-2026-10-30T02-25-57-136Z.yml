@@ -1,0 +1,128 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "🥚 계란 랏 시뮬레이터" [level=1] [ref=e5]
+    - tablist "시나리오" [ref=e6]:
+      - 'tab "기본: 쪼개기와 추적" [selected] [ref=e7]'
+      - tab "A. 합치기 (Merge)" [ref=e8]
+      - tab "B. 소비·변환" [ref=e9]
+      - tab "C. 잔량 ID 정책" [ref=e10]
+    - button "다크 모드로 전환" [ref=e11]: 🌙 다크
+  - generic [ref=e12]:
+    - paragraph [ref=e13]: 30구 한 판을 15개씩 쪼갠 뒤, 상한 계란 하나로 농장까지 거슬러 올라가고 형제 랏까지 찾아냅니다.
+    - generic [ref=e15]:
+      - paragraph [ref=e16]:
+        - generic [ref=e17]: 스텝 3 / 7
+        - text: 출하
+      - generic [ref=e18]:
+        - button "◀ 이전" [ref=e19]
+        - button "다음 ▶" [active] [ref=e20]
+        - button "⟲ 처음부터" [ref=e21]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - heading "🏭 현장 뷰" [level=2] [ref=e24]
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - heading "🏭 창고" [level=3] [ref=e27]
+          - article [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: LOT-001-A
+              - generic [ref=e110]: 계란 15개
+            - generic [ref=e111]:
+              - generic [ref=e112]: 🥚
+              - generic [ref=e113]: 🥚
+              - generic [ref=e114]: 🥚
+              - generic [ref=e115]: 🥚
+              - generic [ref=e116]: 🥚
+              - generic [ref=e117]: 🥚
+              - generic [ref=e118]: 🥚
+              - generic [ref=e119]: 🥚
+              - generic [ref=e120]: 🥚
+              - generic [ref=e121]: 🥚
+              - generic [ref=e122]: 🥚
+              - generic [ref=e123]: 🥚
+              - generic [ref=e124]: 🥚
+              - generic [ref=e125]: 🥚
+              - generic [ref=e126]: 🥚
+        - generic [ref=e167]:
+          - heading "🚚 행복마트" [level=3] [ref=e168]
+          - article [ref=e170]:
+            - generic [ref=e171]:
+              - generic [ref=e172]: LOT-001-B
+              - generic [ref=e173]: 계란 15개
+            - generic [ref=e174]:
+              - generic [ref=e175]: 🥚
+              - generic [ref=e176]: 🥚
+              - generic [ref=e177]: 🥚
+              - generic [ref=e178]: 🥚
+              - generic [ref=e179]: 🥚
+              - generic [ref=e180]: 🥚
+              - generic [ref=e181]: 🥚
+              - generic [ref=e182]: 🥚
+              - generic [ref=e183]: 🥚
+              - generic [ref=e184]: 🥚
+              - generic [ref=e185]: 🥚
+              - generic [ref=e186]: 🥚
+              - generic [ref=e187]: 🥚
+              - generic [ref=e188]: 🥚
+              - generic [ref=e189]: 🥚
+    - generic [ref=e64]:
+      - heading "🌳 족보 뷰 (Lot Genealogy)" [level=2] [ref=e65]
+      - img "랏 계보 그래프" [ref=e66]:
+        - generic [ref=e68]: 입고
+        - generic [ref=e149]: 분할
+        - generic [ref=e152]: 분할
+        - generic [ref=e191]: 출하
+        - generic [ref=e69]:
+          - generic [ref=e71]: 🐔 햇살농장
+          - generic [ref=e72]: 농장코드 A1234
+        - generic [ref=e73]:
+          - generic [ref=e75]: LOT-001
+          - generic [ref=e76]: 계란 (소진)
+        - generic [ref=e153]:
+          - generic [ref=e155]: LOT-001-A
+          - generic [ref=e156]: 계란 15개
+        - generic [ref=e157]:
+          - generic [ref=e159]: LOT-001-B
+          - generic [ref=e160]: 계란 15개
+        - generic [ref=e192]:
+          - generic [ref=e194]: 🚚 행복마트
+          - generic [ref=e195]: 출하처
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e79]: ──
+          - text: 분할·입고·출하
+        - listitem [ref=e80]:
+          - generic [ref=e81]: ──
+          - text: 합치기
+        - listitem [ref=e82]:
+          - generic [ref=e83]: "- -"
+          - text: 소비
+        - listitem [ref=e84]:
+          - generic [ref=e85]: ···
+          - text: 잔량
+        - listitem [ref=e86]:
+          - generic [ref=e87]: ■
+          - text: 시작점(불량)
+        - listitem [ref=e88]:
+          - generic [ref=e89]: ■
+          - text: 추적 경로
+        - listitem [ref=e90]:
+          - generic [ref=e91]: ■
+          - text: 소진(흐리게)
+    - generic [ref=e92]:
+      - heading "📖 해설" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - paragraph [ref=e95]: LOT-001-B는 행복마트로 출하됐습니다. 추적성은 "어디서 왔나"뿐 아니라 "지금 어디 있나"까지 포함합니다.
+        - generic [ref=e197]: 📘 ISO 공통 · ISO 9000 추적성
+    - generic [ref=e101]:
+      - heading "📜 이벤트 로그" [level=2] [ref=e102]
+      - list [ref=e104]:
+        - listitem [ref=e105]:
+          - generic [ref=e106]: "1."
+          - text: "입고: 햇살농장(A1234) → LOT-001 계란 30개"
+        - listitem [ref=e165]:
+          - generic [ref=e166]: "2."
+          - text: "분할: LOT-001 → LOT-001-A(15), LOT-001-B(15)"
+        - listitem [ref=e198]:
+          - generic [ref=e199]: "3."
+          - text: "출하: LOT-001-B → 행복마트"

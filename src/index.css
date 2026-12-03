@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+/* 다크모드는 html.dark 클래스로 제어한다 (기본값: 다크) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+/* 내용보다 화면이 길 때도 배경색이 끊기지 않도록 body에도 배경을 준다 */
+body {
+  @apply bg-white dark:bg-slate-950;
+}

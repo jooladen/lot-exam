@@ -1,0 +1,17 @@
+[      90ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:15801
+[   84474ms] ReferenceError: affectedQtyOf is not defined
+    at http://localhost:5173/src/components/RecallSummary.tsx?t=1793335615748:102:56
+    at Array.map (<anonymous>)
+    at RecallSummary (http://localhost:5173/src/components/RecallSummary.tsx?t=1793335615748:102:36)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[   84475ms] [WARNING] %s
+
+%s
+ An error occurred in the <RecallSummary> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447

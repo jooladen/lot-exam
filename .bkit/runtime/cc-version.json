@@ -1,0 +1,7 @@
+{
+  "version": null,
+  "isOldVersion": false,
+  "detectedAt": "2026-12-03T03:02:41.032Z",
+  "ttlSeconds": 3600,
+  "detectError": "claude --version produced no parsable version"
+}

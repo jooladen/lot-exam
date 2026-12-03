@@ -1,0 +1,104 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - heading "🥚 계란 랏 시뮬레이터" [level=1] [ref=e5]
+    - tablist "시나리오" [ref=e6]:
+      - 'tab "기본: 쪼개기와 추적" [selected] [ref=e7]'
+      - tab "A. 합치기 (Merge)" [ref=e8]
+      - tab "B. 소비·변환" [ref=e9]
+      - tab "C. 잔량 ID 정책" [ref=e10]
+    - button "다크 모드로 전환" [ref=e11]: 🌙 다크
+  - generic [ref=e12]:
+    - paragraph [ref=e13]: 30구 한 판을 15개씩 쪼갠 뒤, 상한 계란 하나로 농장까지 거슬러 올라가고 형제 랏까지 찾아냅니다.
+    - generic [ref=e15]:
+      - paragraph [ref=e16]:
+        - generic [ref=e17]: 스텝 1 / 7
+        - text: 입고
+      - generic [ref=e18]:
+        - button "◀ 이전" [disabled] [ref=e19]
+        - button "다음 ▶" [ref=e20]
+        - button "⟲ 처음부터" [ref=e21]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - heading "🏭 현장 뷰" [level=2] [ref=e24]
+      - generic [ref=e26]:
+        - heading "🏭 창고" [level=3] [ref=e27]
+        - article [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: LOT-001
+            - generic [ref=e32]: 계란 30개
+          - generic [ref=e33]:
+            - generic [ref=e34]: 🥚
+            - generic [ref=e35]: 🥚
+            - generic [ref=e36]: 🥚
+            - generic [ref=e37]: 🥚
+            - generic [ref=e38]: 🥚
+            - generic [ref=e39]: 🥚
+            - generic [ref=e40]: 🥚
+            - generic [ref=e41]: 🥚
+            - generic [ref=e42]: 🥚
+            - generic [ref=e43]: 🥚
+            - generic [ref=e44]: 🥚
+            - generic [ref=e45]: 🥚
+            - generic [ref=e46]: 🥚
+            - generic [ref=e47]: 🥚
+            - generic [ref=e48]: 🥚
+            - generic [ref=e49]: 🥚
+            - generic [ref=e50]: 🥚
+            - generic [ref=e51]: 🥚
+            - generic [ref=e52]: 🥚
+            - generic [ref=e53]: 🥚
+            - generic [ref=e54]: 🥚
+            - generic [ref=e55]: 🥚
+            - generic [ref=e56]: 🥚
+            - generic [ref=e57]: 🥚
+            - generic [ref=e58]: 🥚
+            - generic [ref=e59]: 🥚
+            - generic [ref=e60]: 🥚
+            - generic [ref=e61]: 🥚
+            - generic [ref=e62]: 🥚
+            - generic [ref=e63]: 🥚
+    - generic [ref=e64]:
+      - heading "🌳 족보 뷰 (Lot Genealogy)" [level=2] [ref=e65]
+      - img "랏 계보 그래프" [ref=e66]:
+        - generic [ref=e68]: 입고
+        - generic [ref=e69]:
+          - generic [ref=e71]: 🐔 햇살농장
+          - generic [ref=e72]: 농장코드 A1234
+        - generic [ref=e73]:
+          - generic [ref=e75]: LOT-001
+          - generic [ref=e76]: 계란 30개
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - generic [ref=e79]: ──
+          - text: 분할·입고·출하
+        - listitem [ref=e80]:
+          - generic [ref=e81]: ──
+          - text: 합치기
+        - listitem [ref=e82]:
+          - generic [ref=e83]: "- -"
+          - text: 소비
+        - listitem [ref=e84]:
+          - generic [ref=e85]: ···
+          - text: 잔량
+        - listitem [ref=e86]:
+          - generic [ref=e87]: ■
+          - text: 시작점(불량)
+        - listitem [ref=e88]:
+          - generic [ref=e89]: ■
+          - text: 추적 경로
+        - listitem [ref=e90]:
+          - generic [ref=e91]: ■
+          - text: 소진(흐리게)
+    - generic [ref=e92]:
+      - heading "📖 해설" [level=2] [ref=e93]
+      - generic [ref=e94]:
+        - paragraph [ref=e95]: 햇살농장에서 계란 30개 한 판이 들어왔습니다. 이 판에 LOT-001이라는 고유 이름표를 붙이는 것이 랏 관리의 시작입니다.
+        - generic [ref=e96]:
+          - generic [ref=e98]: 📘 ISO 공통 · ISO 9001 식별
+          - generic [ref=e100]: 📐 ISA-95 · ISA-95 Material Lot
+    - generic [ref=e101]:
+      - heading "📜 이벤트 로그" [level=2] [ref=e102]
+      - list [ref=e104]:
+        - listitem [ref=e105]:
+          - generic [ref=e106]: "1."
+          - text: "입고: 햇살농장(A1234) → LOT-001 계란 30개"

@@ -1,0 +1,49 @@
+[     110ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:15801
+[   43950ms] TypeError: Cannot read properties of undefined (reading '0')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335693385:39:22
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335693385:24:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[   43949ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[   47996ms] TypeError: Cannot read properties of undefined (reading '0')
+    at http://localhost:5173/src/components/EggGrid.tsx?t=1793335697447:39:22
+    at Array.map (<anonymous>)
+    at EggGrid (http://localhost:5173/src/components/EggGrid.tsx?t=1793335697447:24:19)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+[   47996ms] [WARNING] %s
+
+%s
+ An error occurred in the <EggGrid> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447
+[   51571ms] ReferenceError: eggLabelsOf is not defined
+    at LotCard (http://localhost:5173/src/components/LotCard.tsx?t=1793335701054:135:16)
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:14139:12)
+    at renderWithHooks (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:4397:19)
+    at updateFunctionComponent (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5772:16)
+    at beginWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:6388:20)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:941:66)
+    at performUnitOfWork (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9145:92)
+    at workLoopSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9041:37)
+    at renderRootSync (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:9025:6)
+    at performWorkOnRoot (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:8712:27)
+[   51571ms] [WARNING] %s
+
+%s
+ An error occurred in the <LotCard> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=65cc2cbb:5447

@@ -1,0 +1,111 @@
+{
+  "id": "cp-1793326673635",
+  "createdAt": "2026-10-30T02:17:53.635Z",
+  "type": "phase_transition",
+  "phase": "do",
+  "feature": "egg-lot-simulator",
+  "description": "do → check",
+  "pdcaStatusHash": "195c3446a31c367ca31c78da76fe7370100a090b601fdad759d1e330f5d76e28",
+  "pdcaStatus": {
+    "version": "3.0",
+    "lastUpdated": "2026-10-30T02:17:23.171Z",
+    "activeFeatures": [
+      "egg-lot-simulator"
+    ],
+    "primaryFeature": "egg-lot-simulator",
+    "features": {
+      "egg-lot-simulator": {
+        "phase": "do",
+        "startedAt": "2026-10-30T02:02:08.573Z",
+        "updatedAt": "2026-10-30T02:17:23.171Z",
+        "documents": {
+          "plan": "docs/01-plan/features/egg-lot-simulator.plan.md",
+          "roadmap": "docs/ROADMAP.md",
+          "design": "docs/02-design/features/egg-lot-simulator.design.md"
+        },
+        "matchRate": null,
+        "iterationCount": 0,
+        "architecture": "Option C - Pragmatic",
+        "doProgress": {
+          "completedModules": [
+            "module-1",
+            "module-2"
+          ],
+          "pendingModules": [
+            "module-3",
+            "module-4",
+            "module-5"
+          ],
+          "tests": "19 passed"
+        }
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-10-30T01:55:20.783Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-10-30T02:08:18.180Z"
+    },
+    "history": [
+      {
+        "feature": "egg-lot-simulator",
+        "action": "plan_created",
+        "at": "2026-10-30T02:02:08.573Z"
+      },
+      {
+        "timestamp": "2026-10-30T02:02:34.907Z",
+        "feature": "egg-lot-simulator",
+        "event": "PLAN_DONE",
+        "from": "plan",
+        "to": "design",
+        "action": "state_transition",
+        "automationLevel": 2
+      },
+      {
+        "feature": "egg-lot-simulator",
+        "action": "design_created",
+        "at": "2026-10-30T02:07:23.072Z"
+      },
+      {
+        "timestamp": "2026-10-30T02:08:18.179Z",
+        "feature": "egg-lot-simulator",
+        "event": "DESIGN_DONE",
+        "from": "design",
+        "to": "do",
+        "action": "state_transition",
+        "automationLevel": 2
+      },
+      {
+        "feature": "egg-lot-simulator",
+        "action": "do_modules_completed",
+        "modules": [
+          "module-1",
+          "module-2"
+        ],
+        "at": "2026-10-30T02:17:23.171Z"
+      }
+    ],
+    "stateMachine": {
+      "defaultWorkflow": "default",
+      "activeWorkflows": {},
+      "totalTransitions": 0
+    },
+    "automation": {
+      "globalLevel": 2,
+      "trustScore": 38,
+      "pendingApprovals": 0,
+      "lastGateResult": null
+    },
+    "team": {
+      "enabled": true,
+      "stateFile": ".bkit/runtime/agent-state.json",
+      "eventsFile": ".bkit/runtime/agent-events.jsonl"
+    }
+  },
+  "fileHashes": null,
+  "path": "C:\\Users\\jooladen\\Desktop\\cursor_jakup\\lot-exam\\.bkit\\checkpoints\\cp-1793326673635.json"
+}
